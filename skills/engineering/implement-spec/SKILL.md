@@ -18,6 +18,8 @@ Communication to and from subagents should be sparse. Communicate primarily thro
 
 A subagent's report is at most 5 lines, plus the path of a file outside the repo that holds the details. Put this limit in every brief.
 
+Keep the current state of the run in one **state file** outside the repo: the integration branch, the **frontier**, the running subagents and the open decisions. Each update replaces what is out of date, so the file stays short and has one current section.
+
 **Implementer subagents** should be run in the background where possible for maximum concurrency.
 
 ## Steps
