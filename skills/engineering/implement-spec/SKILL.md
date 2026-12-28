@@ -22,6 +22,8 @@ A subagent's report is at most 5 lines, plus the path of a file outside the repo
 
 Keep the current state of the run in one **state file** outside the repo: the integration branch, the **frontier**, the running subagents and the open decisions. Each update replaces what is out of date, so the file stays short and has one current section.
 
+In every brief, say to put `rm` in its own command with a literal full path. A safety check refuses a long script that contains a removal it can't resolve.
+
 **Implementer subagents** should be run in the background where possible for maximum concurrency.
 
 ## Steps
