@@ -10,6 +10,8 @@ The issue tracker should have been provided to you. If not, tell the user to run
 
 The goal is the entire spec implemented on a single **integration branch**, with every ticket resolved the way the issue tracker closes work.
 
+One session covers one spec, and one spec covers one **promote** (one release of the integration branch). If the spec has several rollout steps with their own branches and promotes, stop and tell the user to split it. Unrelated work goes to a different session.
+
 The tickets are not a list of steps. They are a **task graph** with blocking relationships between them. This means there is always a **frontier** of tickets which are ready to be grabbed.
 
 Delegate all hands-on work, including debugging, to subagents, each started with a fresh context window. Your own thread only directs: every merge, fix, test run, review and investigation goes to a subagent, small ones too.
