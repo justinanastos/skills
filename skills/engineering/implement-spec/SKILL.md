@@ -16,6 +16,8 @@ Delegate all hands-on work, including debugging, to subagents, each started with
 
 Communication to and from subagents should be sparse. Communicate primarily through **context pointers**: to the spec, tickets, research notes, and previous commits. Don't duplicate information already available via pointers.
 
+A subagent's report is at most 5 lines, plus the path of a file outside the repo that holds the details. Put this limit in every brief.
+
 **Implementer subagents** should be run in the background where possible for maximum concurrency.
 
 ## Steps
